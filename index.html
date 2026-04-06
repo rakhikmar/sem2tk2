@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <title>GlowTech Beauty — бьюти‑гаджеты</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <link rel="stylesheet" href="style.css">
+    <script defer src="script.js"></script>
+</head>
+<body>
+
+<header class="header">
+    <div class="header-inner">
+        <h1 class="logo">GlowTech Beauty</h1>
+        <div class="header-controls">
+            <button id="theme-btn" class="theme-btn">Тёмная тема</button>
+            <div class="cart">
+                <span>Корзина:</span>
+                <span id="cart-count">0</span>
+            </div>
+        </div>
+    </div>
+</header>
+
+<section class="cover">
+    <div class="cover-content">
+        <h2>Современные бьюти‑гаджеты для ухода за собой</h2>
+        <p>GlowTech Beauty — это подборка устройств, которые помогают ухаживать за кожей, волосами и здоровьем.</p>
+        <button id="scroll-btn" class="btn">Подробнее</button>
+    </div>
+</section>
+
+<section id="catalog" class="catalog">
+    <h2>Каталог</h2>
+
+    <div class="products">
+
+        <div class="product">
+            <img src="https://main-cdn.sbermegamarket.ru/big2/hlr-system/-12/495/709/081/025/324/100051747533b0.jpg">
+            <h3>Массажер SkinLift</h3>
+            <p>Устройство для расслабления мышц лица и улучшения тонуса кожи.</p>
+            <p class="price">4 990 ₽</p>
+            <div class="buttons">
+                <button class="add">В корзину</button>
+                <button class="remove">-</button>
+            </div>
+        </div>
+
+        <div class="product">
+            <img src="https://static01.nyt.com/images/2025/01/20/well/20WELL-SCAM-LEDFACEMASKS-cover/20WELL-SCAM-LEDFACEMASKS-cover-facebookJumbo.jpg">
+            <h3>LED‑маска GlowMask</h3>
+            <p>Светотерапия для улучшения состояния кожи и уменьшения воспалений.</p>
+            <p class="price">7 990 ₽</p>
+            <div class="buttons">
+                <button class="add">В корзину</button>
+                <button class="remove">-</button>
+            </div>
+        </div>
+
+        <div class="product">
+            <img src="https://yandex-images.clstorage.net/QXLu99383/efcdbdfWe/odqXIgnr6gNrCuEM-tfVVGVHj_XaWBeG9oj-Tpc6_lp27QTZF9xLlfya5ZpjMEgJaB3o5SkFaoFda0r9_fCEr6T6zwJRh-JCMguEHKPj6Aw9NrLN3gAn-zJMbpsj2lbD5kXgRX7lNtytmoSLdp2IQY2Y_RQs1LO9TLJ_6XFN7fbNFj7XLH_OY99mwRQfv6mAFKNT5aKUB8_CPMrPk0LmOx5BkHHadZ7wlTN0R_7lKXn5fPlggIiP9XwCJxX5ac12Eap2k5CTUt9PMnF0H9fldKRX21220JujfpzeeweCrteGSWSlWrUuWNlTmHeWWb3hjcztBPzsT610Fn_tzeW9wt2qDtfgHyozVxotbIevtYy8MwP50ly_s9qIvndr9n5PgvloRbJJshBxK4Br9iVtRSUUrWh0ZCs5DMLrvW19SR5NEtajAAOOg7dGwUCve718OLvnIf6Msy_-OH4Tiwqit97RDM0SRVZkBScgB7pVueUtFMGg4MA_-RQmBwXhhdkGVSqy61B3fkdrkjH0c8c59CC3J8Xm2OMzfojCl08SSg9ShRjJIj1KEAm_8Eu6xU0FBcDhMDho-wWQrosBSXFFZm2makOY69ZjWz7d8N8rtfxA66ctbvwjpy4kUi-bPs6_5nEUQf61MhB1yxhnCrlJUS0AybgMrOsBELoDDUnV5So9pjrrdFsyi8vucYyLzwX8SNuDZaqEw1cSNDIje0L6kxrlnEV6Jeb0KTv8pwqxUdklhO0cYFy3ATjqe72pWely1YoeIyDrJl-LGsEY77OpkLwno7Xy5CO73vDefw-uAr_27WjdqnkiBGFnlEeWQfHNURA5hLDMhwGcAhcJqdHJJnmSGlusn1bLr35FnKv_VaAY0y-1OpA3J_YM_jdzgjqnXrGU3XolIni1T-RfflUtqfX4pSjwaE9J3AY3EZGByR51_nJHgEvyUzOaqfgX26FQBKtnQfZgGwMqgDqLy5IA">
+            <h3>HairCare Pro</h3>
+            <p>Умная расчёска с ионизацией для гладких и здоровых волос.</p>
+            <p class="price">3 490 ₽</p>
+            <div class="buttons">
+                <button class="add">В корзину</button>
+                <button class="remove">-</button>
+            </div>
+        </div>
+
+    </div>
+</section>
+
+<section class="extra">
+    <h2>Подбор гаджета</h2>
+    <p>Нажмите, чтобы получить рекомендацию.</p>
+    <button id="suggest-btn" class="btn">Подобрать</button>
+    <p id="suggest-output" class="suggest-output"></p>
+</section>
+
+<section class="form-section">
+    <h2>Оставьте заявку</h2>
+    <form class="form">
+        <label>Ваше имя
+            <input type="text">
+        </label>
+        <label>Email
+            <input type="email">
+        </label>
+        <label>Какой гаджет ищете?
+            <input type="text">
+        </label>
+        <label>Ваш бюджет
+            <input type="number">
+        </label>
+        <label>Комментарий
+            <textarea></textarea>
+        </label>
+        <button class="btn">Отправить</button>
+    </form>
+</section>
+
+<footer class="footer">
+    <p>GlowTech Beauty — бьюти‑гаджеты</p>
+    <p>Работа Рахмановской Марии, 3ВД1</p>
+</footer>
+
+</body>
+</html>
